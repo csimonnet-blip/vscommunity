@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VS Community — Accélérateur Digital pour PME</title>
+<meta name="description" content="VS Community accompagne les PME : sites web, apps sur-mesure, IA, community management.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="VS Community — Accélérateur Digital pour PME">
+<meta property="og:description" content="Sites web, apps sur-mesure, IA et community management pour PME.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#977935">
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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">
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" as="style">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#977935;--gold-light:#efcc85;--gold-warm:#b8943f;--gold-glow:rgba(151,121,53,.08);--gold-glow-s:rgba(151,121,53,.15);--cream:#fdfbf7;--cream-w:#f9f5ed;--blush:#f7f0ea;--sage:#f0f4ee;--lavender:#f3f0f6;--peach:#faf2ee;--sky:#eef3f7;--bg:#fdfbf7;--bg2:#f9f5ed;--card:#fff;--txt:#2c2518;--body:#5a5040;--muted:#8a8070;--light:#b0a898;--border:rgba(151,121,53,.12);--border-s:rgba(151,121,53,.06);--fd:'Cormorant Garamond',Georgia,serif;--fb:'Outfit',system-ui,sans-serif;--r:12px;--rl:20px;--rx:28px;--shadow:0 4px 30px rgba(151,121,53,.08);--sh:0 8px 40px rgba(151,121,53,.12);--tr:.35s cubic-bezier(.4,0,.2,1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;font-size:16px}
+body{font-family:var(--fb);background:var(--bg);color:var(--body);line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.section-label{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.section-label::before{content:'';width:24px;height:1.5px;background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+.section-title{font-family:var(--fd);font-weight:500;font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--txt);margin-bottom:16px}
+.section-title em{font-style:italic;background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.section-desc{font-size:1.05rem;color:var(--muted);max-width:580px;line-height:1.8;font-weight:300}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border-radius:100px;font-family:var(--fb);font-size:.9rem;font-weight:500;cursor:pointer;transition:var(--tr);border:none;text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-warm));color:#fff;box-shadow:0 4px 16px rgba(151,121,53,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(151,121,53,.35)}
+.btn-outline{background:transparent;color:var(--gold);border:1.5px solid var(--border)}
+.btn-outline:hover{background:var(--gold-glow);border-color:var(--gold)}
+.btn-ghost{background:transparent;color:var(--gold);padding:8px 0;font-weight:500}
+.btn-ghost svg{transition:transform .3s}
+.btn-ghost:hover svg{transform:translateX(4px)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 0;background:rgba(253,251,247,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border-s);transition:var(--tr)}
+nav.scrolled{padding:10px 0;box-shadow:0 2px 20px rgba(151,121,53,.06)}
+.nav-inner{display:flex;align-items:center;gap:40px;max-width:1280px;margin:0 auto;padding:0 24px}
+.nav-logo{display:flex;align-items:center;text-decoration:none}
+.nav-logo img{height:52px;width:auto}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none;flex:1}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:400;transition:color .3s;position:relative}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:linear-gradient(90deg,var(--gold),var(--gold-light));transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.nav-links li:last-child{margin-left:auto}
+.nav-cta{padding:11px 24px!important;font-size:.85rem!important;font-weight:600!important;letter-spacing:.02em;border:none!important;background:linear-gradient(135deg,var(--gold),var(--gold-warm))!important;color:#fff!important;box-shadow:0 3px 12px rgba(151,121,53,.3)!important}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(151,121,53,.4)!important}
+.mobile-toggle{display:none;background:none;border:none;cursor:pointer;color:var(--txt);padding:8px}
+.mobile-menu{display:none;position:fixed;inset:0;z-index:999;background:rgba(253,251,247,.98);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:var(--txt);text-decoration:none;font-size:1.3rem;font-family:var(--fd)}
+.mobile-close{position:absolute;top:20px;right:24px;background:none;border:none;color:var(--txt);font-size:1.8rem;cursor:pointer}
+
+/* HERO */
+.hero{min-height:auto;display:flex;align-items:center;position:relative;overflow:hidden;padding:100px 0 60px;background:var(--cream)}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 75% 30%,rgba(239,204,133,.12) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 20% 70%,rgba(151,121,53,.05) 0%,transparent 50%)}
+.hero-pattern{position:absolute;inset:0;opacity:.015;background-image:radial-gradient(circle at 1px 1px,var(--gold) 1px,transparent 0);background-size:40px 40px}
+.hero-content{position:relative;z-index:1;max-width:720px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 20px;border-radius:100px;background:rgba(255,255,255,.8);border:1px solid var(--border);margin-bottom:20px;animation:fadeUp .8s ease-out;backdrop-filter:blur(10px)}
+.hero-badge-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-badge-text{font-size:.78rem;font-weight:500;color:var(--gold);letter-spacing:.06em}
+.hero-title{font-family:var(--fd);font-weight:400;font-size:clamp(2.6rem,5.5vw,4.2rem);line-height:1.1;color:var(--txt);margin-bottom:24px;animation:fadeUp .8s ease-out .1s both}
+.hero-title em{font-style:italic;font-weight:500;background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-title .line{display:block}
+.hero-desc{font-size:1.1rem;color:var(--muted);line-height:1.85;max-width:540px;margin-bottom:36px;font-weight:300;animation:fadeUp .8s ease-out .2s both}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .8s ease-out .3s both}
+.hero-stats{display:flex;gap:40px;margin-top:40px;padding-top:28px;border-top:1px solid var(--border);animation:fadeUp .8s ease-out .4s both}
+.hero-stat-number{font-family:var(--fd);font-size:2.2rem;font-weight:600;line-height:1;background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-stat-label{font-size:.82rem;color:var(--light);margin-top:6px;font-weight:300}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* TRUST */
+.trust-bar{padding:36px 0;background:#fff;border-bottom:1px solid var(--border-s)}
+.trust-bar-label{text-align:center;font-size:.72rem;color:var(--light);letter-spacing:.12em;text-transform:uppercase;margin-bottom:28px;font-weight:500}
+.trust-logos{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap;opacity:.35}
+.trust-logo{font-family:var(--fd);font-size:1.2rem;font-weight:600;color:var(--txt);letter-spacing:.02em}
+
+/* SERVICES */
+.services{padding:110px 0;background:#fff}
+.services-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:56px;gap:40px;flex-wrap:wrap}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{background:var(--cream);border:1px solid var(--border-s);border-radius:var(--rl);padding:36px 28px;transition:var(--tr);position:relative;overflow:hidden}
+.service-card:hover{background:#fff;border-color:var(--border);transform:translateY(-4px);box-shadow:var(--sh)}
+.service-card::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold-light),var(--gold),var(--gold-light),transparent);opacity:0;transition:opacity .4s}
+.service-card:hover::after{opacity:1}
+.service-icon{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:22px;font-size:1.5rem}
+.service-icon.web{background:var(--sky)}.service-icon.ai{background:var(--lavender)}.service-icon.social{background:var(--peach)}.service-icon.content{background:var(--sage)}.service-icon.press{background:var(--blush)}.service-icon.app{background:#f0eef7}
+.service-title{font-family:var(--fd);font-size:1.3rem;font-weight:600;color:var(--txt);margin-bottom:10px}
+.service-desc{font-size:.9rem;color:var(--muted);line-height:1.7;margin-bottom:20px;font-weight:300}
+.service-features{list-style:none;display:flex;flex-direction:column;gap:7px}
+.service-features li{font-size:.83rem;color:var(--muted);font-weight:400;display:flex;align-items:center;gap:8px}
+.service-features li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold-light);flex-shrink:0}
+
+/* PROCESS */
+.process{padding:110px 0;background:var(--cream-w);position:relative}
+.process::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(239,204,133,.1) 0%,transparent 60%)}
+.process-inner{position:relative;z-index:1}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+.process-step{text-align:center;padding:32px 20px;background:rgba(255,255,255,.7);border-radius:var(--rl);border:1px solid var(--border-s);backdrop-filter:blur(10px)}
+.process-step-num{font-family:var(--fd);font-size:2.8rem;font-weight:300;line-height:1;margin-bottom:16px;background:linear-gradient(135deg,var(--gold-light),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;opacity:.6}
+.process-step-title{font-weight:600;font-size:1rem;color:var(--txt);margin-bottom:8px}
+.process-step-desc{font-size:.85rem;color:var(--muted);line-height:1.6;font-weight:300}
+
+/* PORTFOLIO */
+.portfolio{padding:110px 0;background:#fff}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:56px}
+.portfolio-item{border-radius:var(--rx);overflow:hidden;border:1px solid var(--border-s);transition:var(--tr);background:var(--cream)}
+.portfolio-item:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.portfolio-preview{height:240px;position:relative;overflow:hidden}
+.portfolio-preview-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.portfolio-mockup{width:82%;height:78%;border-radius:10px;background:rgba(255,255,255,.95);border:1px solid rgba(0,0,0,.06);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.mockup-bar{height:28px;background:#f8f6f2;display:flex;align-items:center;padding:0 12px;gap:6px;border-bottom:1px solid rgba(0,0,0,.04)}
+.mockup-dot{width:8px;height:8px;border-radius:50%}
+.mockup-content{flex:1;padding:14px;display:flex;flex-direction:column;gap:8px}
+.mockup-line{height:7px;border-radius:4px;background:#f0ece4}
+.mockup-line.short{width:55%}.mockup-line.medium{width:75%}.mockup-line.accent{background:var(--gold-glow-s);width:40%}
+.mockup-block{height:50px;border-radius:8px;background:#f5f2ec;margin-top:4px}
+.portfolio-info{padding:28px}
+.portfolio-tags{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.portfolio-tag{padding:4px 14px;border-radius:100px;font-size:.72rem;font-weight:500;background:var(--gold-glow);color:var(--gold);border:1px solid var(--border)}
+.portfolio-title{font-family:var(--fd);font-size:1.3rem;font-weight:600;color:var(--txt);margin-bottom:8px}
+.portfolio-desc{font-size:.88rem;color:var(--muted);line-height:1.65;margin-bottom:14px;font-weight:300}
+.portfolio-result{font-size:.85rem;color:#4a8c5c;font-weight:500;display:flex;align-items:center;gap:6px}
+.portfolio-result::before{content:'↑';font-weight:700}
+
+/* TESTIMONIALS */
+.testimonials{padding:110px 0;background:var(--cream-w)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.testimonial-card{background:#fff;border:1px solid var(--border-s);border-radius:var(--rx);padding:32px 28px;transition:var(--tr)}
+.testimonial-card:hover{box-shadow:var(--shadow);border-color:var(--border)}
+.testimonial-quote{font-family:var(--fd);font-size:2.5rem;color:var(--gold-light);line-height:1;margin-bottom:8px;opacity:.6}
+.testimonial-text{font-size:.95rem;line-height:1.8;color:var(--body);margin-bottom:24px;font-weight:300}
+.testimonial-author{display:flex;align-items:center;gap:14px}
+.testimonial-avatar{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:600;font-size:1rem}
+.v1{background:var(--blush);color:var(--gold)}.v2{background:var(--sage);color:#5a7a5f}.v3{background:var(--lavender);color:#7a6a8a}
+.v4{background:var(--sky);color:#5a7a8a}.v5{background:var(--peach);color:#8a6a5a}.v6{background:#f0eef7;color:#6a5a7a}
+.testimonial-name{font-weight:600;font-size:.9rem;color:var(--txt)}
+.testimonial-role{font-size:.78rem;color:var(--light);font-weight:300}
+.testimonial-company{font-size:.75rem;color:var(--gold);font-weight:500;margin-top:2px}
+
+/* AI */
+.ai-section{padding:110px 0;background:#fff;overflow:hidden}
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin-top:48px}
+.ai-features{display:flex;flex-direction:column;gap:16px}
+.ai-feature{display:flex;gap:18px;padding:20px;border-radius:var(--r);transition:var(--tr);border:1px solid transparent}
+.ai-feature:hover{background:var(--cream);border-color:var(--border-s)}
+.ai-feature-icon{width:44px;height:44px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+.ai-feature-title{font-weight:600;margin-bottom:4px;font-size:.95rem;color:var(--txt)}
+.ai-feature-desc{font-size:.85rem;color:var(--muted);line-height:1.65;font-weight:300}
+.ai-visual{position:relative;height:400px;background:var(--cream);border:1px solid var(--border-s);border-radius:var(--rx);overflow:hidden}
+.ai-visual-content{padding:32px;width:100%;height:100%;display:flex;align-items:center}
+.ai-terminal{width:100%;background:#fff;border-radius:14px;border:1px solid var(--border-s);overflow:hidden;box-shadow:0 2px 20px rgba(151,121,53,.06)}
+.ai-terminal-bar{padding:12px 16px;border-bottom:1px solid var(--border-s);display:flex;gap:6px;align-items:center}
+.ai-terminal-dot{width:8px;height:8px;border-radius:50%}
+.ai-terminal-body{padding:24px;font-family:'SF Mono',Consolas,monospace;font-size:.82rem}
+.ai-terminal-line{margin-bottom:8px;color:var(--muted)}
+.ai-terminal-line .prompt{color:var(--gold);font-weight:600}
+.ai-terminal-line .output{color:#4a8c5c}
+.ai-cursor{display:inline-block;width:8px;height:14px;background:var(--gold);animation:blink 1s step-end infinite;border-radius:1px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+
+/* PRICING */
+.pricing{padding:110px 0;background:var(--cream-w)}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.pricing-card{background:#fff;border:1px solid var(--border-s);border-radius:var(--rx);padding:36px 28px;transition:var(--tr);position:relative}
+.pricing-card:hover{box-shadow:var(--shadow)}
+.pricing-card.featured{border-color:var(--gold);box-shadow:0 4px 30px rgba(151,121,53,.12)}
+.pricing-card.featured::before{content:'Le plus populaire';position:absolute;top:-13px;left:50%;transform:translateX(-50%);padding:5px 18px;border-radius:100px;background:linear-gradient(135deg,var(--gold),var(--gold-warm));color:#fff;font-size:.72rem;font-weight:600}
+.pricing-name{font-family:var(--fd);font-size:1.4rem;font-weight:600;color:var(--txt);margin-bottom:6px}
+.pricing-desc{font-size:.85rem;color:var(--muted);margin-bottom:24px;line-height:1.6;font-weight:300}
+.pricing-price{font-family:var(--fd);font-size:2.4rem;font-weight:600;color:var(--txt);margin-bottom:4px}
+.pricing-price span{font-size:1rem;color:var(--light);font-weight:300}
+.pricing-note{font-size:.78rem;color:var(--light);margin-bottom:24px}
+.pricing-features{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.pricing-features li{font-size:.88rem;color:var(--body);display:flex;align-items:flex-start;gap:10px;font-weight:300}
+.pricing-features li::before{content:'✓';color:var(--gold);font-weight:700;flex-shrink:0}
+.pricing-cta{width:100%;justify-content:center}
+
+/* CTA BANNER */
+.cta-banner{padding:100px 0;position:relative;overflow:hidden;background:linear-gradient(135deg,#f9f5ed,#f0ece4)}
+.cta-banner::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 50%,rgba(239,204,133,.12) 0%,transparent 60%)}
+.cta-banner-inner{position:relative;z-index:1;text-align:center;max-width:640px;margin:0 auto}
+.cta-banner-title{font-family:var(--fd);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:400;line-height:1.2;color:var(--txt);margin-bottom:16px}
+.cta-banner-title em{font-style:italic;background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.cta-banner-desc{font-size:1.05rem;color:var(--muted);margin-bottom:32px;line-height:1.75;font-weight:300}
+.cta-banner-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* CONTACT */
+.contact{padding:110px 0;background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
+.contact-info-item{display:flex;gap:16px;margin-bottom:28px}
+.contact-info-icon{width:44px;height:44px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.1rem;background:var(--cream);border:1px solid var(--border-s)}
+.contact-info-label{font-size:.78rem;color:var(--light);margin-bottom:2px}
+.contact-info-value{font-weight:500;color:var(--txt);font-size:.95rem}
+.contact-info-value a{color:var(--txt);text-decoration:none}
+.contact-info-value a:hover{color:var(--gold)}
+.audit-box{margin-top:32px;padding:28px;background:linear-gradient(135deg,var(--cream),var(--blush));border-radius:var(--rl);border:1px solid var(--border)}
+.audit-box-title{font-family:var(--fd);font-size:1.1rem;font-weight:600;color:var(--txt);margin-bottom:8px}
+.audit-box-desc{font-size:.88rem;color:var(--muted);line-height:1.65;font-weight:300}
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.form-row{display:flex;gap:14px}
+.form-group{flex:1;display:flex;flex-direction:column;gap:6px}
+.form-label{font-size:.82rem;color:var(--body);font-weight:500}
+.form-input,.form-select,.form-textarea{padding:13px 18px;border-radius:var(--r);background:var(--cream);border:1px solid var(--border-s);color:var(--txt);font-family:var(--fb);font-size:.92rem;transition:var(--tr);outline:none}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--gold-light);box-shadow:0 0 0 3px var(--gold-glow);background:#fff}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--light)}
+.form-textarea{resize:vertical;min-height:110px}
+.form-select{cursor:pointer}
+
+/* FAQ */
+.faq{padding:110px 0;background:var(--cream-w)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+.faq-item{background:#fff;border:1px solid var(--border-s);border-radius:var(--rl);overflow:hidden}
+.faq-question{padding:22px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:500;font-size:.92rem;color:var(--txt);transition:color .3s;user-select:none}
+.faq-question:hover{color:var(--gold)}
+.faq-icon{width:28px;height:28px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--gold);transition:transform .3s,background .3s;flex-shrink:0;margin-left:14px}
+.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--gold-glow-s)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-answer-inner{padding:0 24px 22px;font-size:.88rem;color:var(--muted);line-height:1.75;font-weight:300}
+.faq-item.open .faq-answer{max-height:300px}
+
+/* BLOG */
+.blog{padding:110px 0;background:var(--cream)}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.blog-card{background:#fff;border-radius:var(--rl);border:1px solid var(--border-s);overflow:hidden;transition:var(--tr);cursor:pointer}
+.blog-card:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.blog-card-cover{width:100%;height:200px;object-fit:cover;background:linear-gradient(135deg,var(--cream),var(--blush));display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:2.5rem;overflow:hidden}
+.blog-card-cover img{width:100%;height:100%;object-fit:cover}
+.blog-card-body{padding:24px}
+.blog-card-date{font-size:.75rem;color:var(--light);font-weight:500;margin-bottom:8px}
+.blog-card-title{font-family:var(--fd);font-size:1.05rem;font-weight:600;color:var(--txt);margin-bottom:8px;line-height:1.4}
+.blog-card-excerpt{font-size:.85rem;color:var(--muted);line-height:1.6;font-weight:300;margin-bottom:12px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.blog-card-tags{display:flex;gap:6px;flex-wrap:wrap}
+.blog-card-tag{padding:3px 10px;border-radius:100px;font-size:.72rem;font-weight:500;background:var(--cream);color:var(--gold);border:1px solid var(--border-s)}
+.blog-more{text-align:center;margin-top:40px}
+.blog-overlay{display:none;position:fixed;inset:0;z-index:1500;background:#fff;overflow-y:auto}
+.blog-overlay.open{display:block}
+.blog-overlay-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--border-s);padding:16px 0}
+.blog-overlay-nav{display:flex;justify-content:space-between;align-items:center}
+.blog-overlay-back{background:none;border:none;font-family:var(--fb);font-size:.92rem;color:var(--gold);cursor:pointer;font-weight:500;display:flex;align-items:center;gap:6px}
+.blog-overlay-back:hover{text-decoration:underline}
+.blog-list{max-width:900px;margin:48px auto;padding:0 20px}
+.blog-list-title{font-family:var(--fd);font-size:2rem;font-weight:600;color:var(--txt);margin-bottom:8px}
+.blog-list-desc{font-size:.92rem;color:var(--muted);margin-bottom:40px}
+.blog-article{max-width:760px;margin:48px auto;padding:0 20px}
+.blog-article-title{font-family:var(--fd);font-size:2rem;font-weight:600;color:var(--txt);margin-bottom:12px;line-height:1.3}
+.blog-article-meta{font-size:.82rem;color:var(--light);margin-bottom:24px;display:flex;gap:16px;align-items:center}
+.blog-article-cover{width:100%;max-height:420px;object-fit:cover;border-radius:var(--rl);margin-bottom:32px}
+.blog-article-content{font-size:.95rem;color:var(--body);line-height:1.8;font-weight:300}
+.blog-article-content p{margin-bottom:16px}
+.blog-article-content strong{font-weight:600;color:var(--txt)}
+.blog-article-content em{font-style:italic}
+.blog-article-content a{color:var(--gold);text-decoration:underline}
+.blog-article-content img{max-width:100%;border-radius:var(--r);margin:16px 0}
+.blog-article-content .video-embed{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:var(--r);margin:16px 0}
+.blog-article-content .video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+.blog-article-tags{margin-top:32px;display:flex;gap:8px;flex-wrap:wrap}
+.blog-cover-upload{display:flex;gap:12px;align-items:flex-end}
+.blog-cover-upload input[type="file"]{font-size:.82rem}
+.blog-cover-preview{width:80px;height:50px;border-radius:6px;object-fit:cover;border:1px solid var(--border-s)}
+.admin-field select{width:100%;padding:10px 14px;border-radius:8px;border:1px solid var(--border-s);font-family:var(--fb);font-size:.88rem;transition:var(--tr);outline:none;background:#fff;cursor:pointer}
+.admin-field select:focus{border-color:var(--gold-light);box-shadow:0 0 0 2px var(--gold-glow)}
+
+/* FOOTER */
+footer{padding:64px 0 28px;background:var(--txt);color:rgba(255,255,255,.6)}
+footer a{color:rgba(255,255,255,.6);text-decoration:none}
+footer a:hover{color:var(--gold-light)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-logo{margin-bottom:16px}
+.footer-logo img{height:44px;width:auto;opacity:.9}
+.footer-brand-desc{font-size:.88rem;line-height:1.7;max-width:280px;font-weight:300}
+.footer-heading{font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px;color:rgba(255,255,255,.9)}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.88rem;font-weight:300}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;border-top:1px solid rgba(255,255,255,.08)}
+.footer-copy{font-size:.78rem;opacity:.5}
+.footer-socials{display:flex;gap:12px}
+.footer-social{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:.8rem;transition:var(--tr)}
+.footer-social:hover{background:rgba(239,204,133,.15);border-color:rgba(239,204,133,.3);color:var(--gold-light)}
+
+/* ADMIN PANEL */
+.admin-trigger{position:fixed;bottom:20px;right:20px;z-index:900;width:44px;height:44px;border-radius:50%;background:var(--txt);color:var(--gold-light);border:none;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,.2);transition:var(--tr);opacity:.5}
+.admin-trigger:hover{opacity:1;transform:scale(1.1)}
+.admin-overlay{display:none;position:fixed;inset:0;z-index:2000;background:rgba(44,37,24,.6);backdrop-filter:blur(8px);align-items:center;justify-content:center}
+.admin-overlay.open{display:flex}
+.admin-panel{background:#fff;border-radius:var(--rx);width:90%;max-width:800px;max-height:85vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.2);position:relative}
+.admin-header{padding:28px 32px;border-bottom:1px solid var(--border-s);display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;z-index:1;border-radius:var(--rx) var(--rx) 0 0}
+.admin-title{font-family:var(--fd);font-size:1.4rem;font-weight:600;color:var(--txt)}
+.admin-close{background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--muted);padding:4px}
+.admin-close:hover{color:var(--txt)}
+.admin-body{padding:32px}
+.admin-login{max-width:360px;margin:0 auto;text-align:center}
+.admin-login h3{font-family:var(--fd);font-size:1.3rem;margin-bottom:8px;color:var(--txt)}
+.admin-login p{font-size:.88rem;color:var(--muted);margin-bottom:24px}
+.admin-tabs{display:flex;gap:8px;margin-bottom:28px;border-bottom:1px solid var(--border-s);padding-bottom:12px}
+.admin-tab{padding:8px 18px;border-radius:100px;font-size:.85rem;font-weight:500;cursor:pointer;background:transparent;border:1px solid transparent;color:var(--muted);transition:var(--tr)}
+.admin-tab.active{background:var(--gold-glow-s);color:var(--gold);border-color:var(--border)}
+.admin-tab:hover{color:var(--gold)}
+.admin-section{display:none}
+.admin-section.active{display:block}
+.admin-item{background:var(--cream);border:1px solid var(--border-s);border-radius:var(--rl);padding:20px;margin-bottom:16px}
+.admin-item-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.admin-item-title{font-weight:600;font-size:.95rem;color:var(--txt)}
+.admin-item-actions{display:flex;gap:8px}
+.admin-btn-sm{padding:6px 14px;border-radius:100px;font-size:.78rem;font-weight:500;cursor:pointer;border:1px solid var(--border);background:#fff;color:var(--body);transition:var(--tr)}
+.admin-btn-sm:hover{border-color:var(--gold);color:var(--gold)}
+.admin-btn-sm.danger{color:#c44;border-color:rgba(204,68,68,.2)}
+.admin-btn-sm.danger:hover{background:rgba(204,68,68,.05);border-color:#c44}
+.admin-field{margin-bottom:12px}
+.admin-field label{display:block;font-size:.8rem;font-weight:500;color:var(--body);margin-bottom:4px}
+.admin-field input,.admin-field textarea{width:100%;padding:10px 14px;border-radius:8px;border:1px solid var(--border-s);font-family:var(--fb);font-size:.88rem;transition:var(--tr);outline:none;background:#fff}
+.admin-field input:focus,.admin-field textarea:focus{border-color:var(--gold-light);box-shadow:0 0 0 2px var(--gold-glow)}
+.admin-field textarea{min-height:80px;resize:vertical}
+.admin-save-bar{position:sticky;bottom:0;padding:16px 32px;background:#fff;border-top:1px solid var(--border-s);display:flex;justify-content:flex-end;gap:12px;border-radius:0 0 var(--rx) var(--rx)}
+.admin-add-btn{width:100%;padding:14px;border-radius:var(--rl);border:2px dashed var(--border);background:transparent;color:var(--muted);font-family:var(--fb);font-size:.88rem;cursor:pointer;transition:var(--tr)}
+.admin-add-btn:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-glow)}
+.admin-toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(20px);z-index:3000;padding:14px 24px;border-radius:var(--r);background:var(--txt);color:#fff;font-size:.88rem;font-weight:500;box-shadow:0 8px 30px rgba(0,0,0,.2);opacity:0;transition:all .3s;pointer-events:none}
+.admin-toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* BACK TO TOP */
+.back-to-top{position:fixed;bottom:80px;right:20px;z-index:800;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;border:none;cursor:pointer;font-size:1.2rem;opacity:0;transform:translateY(10px);transition:all .3s;box-shadow:0 4px 16px rgba(151,121,53,.3)}
+.back-to-top.visible{opacity:1;transform:translateY(0)}
+.back-to-top:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(151,121,53,.4)}
+
+/* EDITABLE HIGHLIGHT */
+[data-editable]:hover{outline:2px dashed var(--gold-light);outline-offset:4px;cursor:pointer}
+
+/* RESPONSIVE */
+@media(max-width:1024px){.services-grid{grid-template-columns:repeat(2,1fr)}.process-steps{grid-template-columns:repeat(2,1fr)}.pricing-grid{grid-template-columns:repeat(2,1fr)}.blog-grid{grid-template-columns:repeat(2,1fr)}.pricing-card:last-child{grid-column:span 2;max-width:420px;justify-self:center}.ai-grid{grid-template-columns:1fr}.ai-visual{height:320px}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.nav-links{display:none}.mobile-toggle{display:block}.services-grid,.process-steps,.portfolio-grid,.testimonials-grid,.pricing-grid,.faq-grid,.blog-grid{grid-template-columns:1fr}.pricing-card:last-child{grid-column:auto;max-width:none}.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:28px}.hero-stats{gap:20px;flex-wrap:wrap}.form-row{flex-direction:column}.footer-bottom{flex-direction:column;gap:14px}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease-out,transform .7s ease-out}
+.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="masthead">
+    <div class="nav-inner">
+        <a href="/" class="nav-logo"><img src="data:image/jpeg;base64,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" alt="VS Community"></a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#temoignages">Témoignages</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#ia">Intelligence IA</a></li>
+            <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact" class="btn nav-cta">Consultation gratuite</a></li>
+        </ul>
+        <button class="mobile-toggle" onclick="openMobileMenu()" aria-label="Menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="closeMobileMenu()">×</button>
+    <a href="#services" onclick="closeMobileMenu()">Services</a>
+    <a href="#realisations" onclick="closeMobileMenu()">Réalisations</a>
+    <a href="#temoignages" onclick="closeMobileMenu()">Témoignages</a>
+    <a href="#blog" onclick="closeMobileMenu()">Blog</a>
+    <a href="#ia" onclick="closeMobileMenu()">Intelligence IA</a>
+    <a href="#tarifs" onclick="closeMobileMenu()">Tarifs</a>
+    <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
+    <a href="#contact" class="btn btn-primary" onclick="closeMobileMenu()">Consultation gratuite</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+    <div class="hero-bg"><div class="hero-pattern"></div></div>
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <div class="hero-badge-dot"></div>
+                <span class="hero-badge-text">Partenaire digital des PME depuis 2019</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line">Propulsez votre</span>
+                <span class="line"><em>entreprise</em> dans</span>
+                <span class="line">l'ère digitale</span>
+            </h1>
+            <p class="hero-desc">Nous accompagnons les PME du Var et de la région PACA dans leur transformation numérique : sites web performants, applications sur-mesure, community management et communication digitale.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Demander un audit gratuit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                <a href="#realisations" class="btn btn-outline">Voir nos réalisations</a>
+            </div>
+            <div class="hero-stats" id="heroStats">
+                <div><div class="hero-stat-number" data-target="100" data-prefix="" data-suffix="K+">100K+</div><div class="hero-stat-label">Abonnés Facebook</div></div>
+                <div><div class="hero-stat-number" data-target="98" data-prefix="" data-suffix="%">98%</div><div class="hero-stat-label">Clients satisfaits</div></div>
+                <div><div class="hero-stat-number" data-target="340" data-prefix="+" data-suffix="%">+340%</div><div class="hero-stat-label">Visibilité moyenne</div></div>
+                <div><div class="hero-stat-number" data-target="6" data-prefix="" data-suffix="">6</div><div class="hero-stat-label">Années d'expertise</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust-bar">
+    <div class="container">
+        <div class="trust-bar-label">Ils nous font confiance</div>
+        <div class="trust-logos">
+            <span class="trust-logo">Géric-Elec</span>
+            <span class="trust-logo">Cuers Entreprendre</span>
+            <span class="trust-logo">Umané by Sama</span>
+            <span class="trust-logo">Cuers Inside</span>
+            <span class="trust-logo">La Farlède Comm.</span>
+            <span class="trust-logo">PME du Var</span>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+    <div class="container">
+        <div class="services-header reveal">
+            <div>
+                <div class="section-label">Nos expertises</div>
+                <h2 class="section-title">Tout ce dont votre PME a <em>besoin</em></h2>
+                <p class="section-desc">Une approche 360° pour digitaliser votre entreprise, automatiser vos tâches et développer votre clientèle.</p>
+            </div>
+            <a href="#contact" class="btn btn-ghost">Discutons de votre projet <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon web">🌐</div>
+                <h3 class="service-title">Création de sites web</h3>
+                <p class="service-desc">Des sites vitrines et e-commerce qui convertissent vos visiteurs en clients. Design moderne, SEO optimisé.</p>
+                <ul class="service-features"><li>Design responsive sur-mesure</li><li>Optimisation SEO intégrée</li><li>Rédaction de contenu persuasif</li><li>Analytics et suivi de performance</li></ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon ai">🤖</div>
+                <h3 class="service-title">Intégration IA au quotidien</h3>
+                <p class="service-desc">Libérez du temps en automatisant les tâches répétitives grâce à l'intelligence artificielle.</p>
+                <ul class="service-features"><li>Automatisation des processus</li><li>Chatbots et support client IA</li><li>Génération de devis automatique</li><li>Analyse prédictive de données</li></ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon social">📱</div>
+                <h3 class="service-title">Community Management</h3>
+                <p class="service-desc">Gestion complète de vos réseaux sociaux : Facebook, Instagram, LinkedIn. Engagement client.</p>
+                <ul class="service-features"><li>Stratégie éditoriale personnalisée</li><li>Création de contenu visuel</li><li>Gestion des interactions</li><li>Détection et qualification de leads</li></ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon content">✍️</div>
+                <h3 class="service-title">Contenu & Rédaction web</h3>
+                <p class="service-desc">Du contenu engageant qui représente la valeur de votre entreprise et convertit vos prospects.</p>
+                <ul class="service-features"><li>Pages de vente persuasives</li><li>Articles de blog optimisés SEO</li><li>Newsletters et email marketing</li><li>Fiches produits et descriptions</li></ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon press">🎤</div>
+                <h3 class="service-title">Interviews & Relations presse</h3>
+                <p class="service-desc">Interviews professionnelles, diffusion Facebook, presse locale et associations sectorielles.</p>
+                <ul class="service-features"><li>Rédaction et mise en forme d'interviews</li><li>Diffusion multi-canal ciblée</li><li>Relations presse locale</li><li>Partenariats associatifs</li></ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon app">📲</div>
+                <h3 class="service-title">Applications sur-mesure</h3>
+                <p class="service-desc">Applications web et mobiles (iOS/Android) : plannings, devis, gestion de tâches, communication équipe.</p>
+                <ul class="service-features"><li>Apps mobiles iOS & Android</li><li>Gestion de plannings et tâches</li><li>Demande de devis en ligne</li><li>Communication client/employés</li></ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+    <div class="container process-inner">
+        <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto">
+            <div class="section-label" style="justify-content:center">Notre méthode</div>
+            <h2 class="section-title">Un processus <em>simple</em> et efficace</h2>
+            <p class="section-desc" style="margin:0 auto">De l'audit initial à la livraison, nous vous accompagnons à chaque étape.</p>
+        </div>
+        <div class="process-steps reveal">
+            <div class="process-step"><div class="process-step-num">01</div><div class="process-step-title">Audit gratuit</div><div class="process-step-desc">Analyse de votre présence digitale et identification des opportunités.</div></div>
+            <div class="process-step"><div class="process-step-num">02</div><div class="process-step-title">Stratégie sur-mesure</div><div class="process-step-desc">Un plan d'action personnalisé avec objectifs clairs et mesurables.</div></div>
+            <div class="process-step"><div class="process-step-num">03</div><div class="process-step-title">Réalisation</div><div class="process-step-desc">Conception et développement avec des points d'avancement réguliers.</div></div>
+            <div class="process-step"><div class="process-step-num">04</div><div class="process-step-title">Suivi & Croissance</div><div class="process-step-desc">Accompagnement continu, optimisations et reporting mensuel.</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="realisations">
+    <div class="container">
+        <div class="reveal">
+            <div class="section-label">Nos réalisations</div>
+            <h2 class="section-title">Des résultats qui <em>parlent</em></h2>
+            <p class="section-desc">Quelques projets réalisés pour des entreprises du Var et de la région.</p>
+        </div>
+        <div class="portfolio-grid" id="portfolio-container">
+            <div class="portfolio-item reveal" data-editable="portfolio">
+                <div class="portfolio-preview"><div class="portfolio-preview-bg has-screenshot" style="background:linear-gradient(135deg,#e8ede6,#d4ddd0)"><img class="portfolio-screenshot" src="https://image.thum.io/get/width/600/crop/400/https://www.geric-elec.fr" alt="Site Géric-Elec" loading="lazy"></div></div>
+                <div class="portfolio-info">
+                    <div class="portfolio-tags"><span class="portfolio-tag">Site web</span><span class="portfolio-tag">SEO</span><span class="portfolio-tag">Contenu</span></div>
+                    <h3 class="portfolio-title">Géric-Elec — Électricien à Cuers</h3>
+                    <p class="portfolio-desc">Création du site vitrine complet avec présentation des prestations, certifications Qualifelec et optimisation SEO locale pour un électricien du Var.</p>
+                    <div class="portfolio-result">+200% de demandes de devis en ligne</div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-editable="portfolio">
+                <div class="portfolio-preview"><div class="portfolio-preview-bg has-screenshot" style="background:linear-gradient(135deg,#eef3f7,#dce6ee)"><img class="portfolio-screenshot" src="https://image.thum.io/get/width/600/crop/400/https://cuersentreprendre.fr/" alt="Cuers Entreprendre" loading="lazy"></div></div>
+                <div class="portfolio-info">
+                    <div class="portfolio-tags"><span class="portfolio-tag">Plateforme web</span><span class="portfolio-tag">Réseau local</span><span class="portfolio-tag">Annuaire</span></div>
+                    <h3 class="portfolio-title">Cuers Entreprendre — Réseau d'entrepreneurs</h3>
+                    <p class="portfolio-desc">Développement d'une plateforme communautaire complète : annuaire professionnel, forum, événements et assistant IA pour les entrepreneurs de Cuers.</p>
+                    <div class="portfolio-result">+150 entrepreneurs inscrits</div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-editable="portfolio">
+                <div class="portfolio-preview"><div class="portfolio-preview-bg" style="background:linear-gradient(135deg,#f8f0f5,#ede0e8);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center"><div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);display:flex;align-items:center;justify-content:center;margin-bottom:12px"><svg width="36" height="36" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div><div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:16px;color:#1a1a2e;margin-bottom:4px">@umanebysama</div><div style="font-size:12px;color:#666;margin-bottom:12px">Décoration d'intérieur</div><div style="display:flex;gap:24px;margin-bottom:12px"><div style="text-align:center"><div style="font-weight:700;font-size:18px;color:#1a1a2e">202</div><div style="font-size:10px;color:#888">posts</div></div><div style="text-align:center"><div style="font-weight:700;font-size:18px;color:#1a1a2e">5,3K</div><div style="font-size:10px;color:#888">followers</div></div><div style="text-align:center"><div style="font-weight:700;font-size:18px;color:#1a1a2e">92</div><div style="font-size:10px;color:#888">suivi(e)s</div></div></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:100%;max-width:200px"><div style="aspect-ratio:1;background:#c4a882;border-radius:2px"></div><div style="aspect-ratio:1;background:#8b6f47;border-radius:2px"></div><div style="aspect-ratio:1;background:#d4b896;border-radius:2px"></div><div style="aspect-ratio:1;background:#a08060;border-radius:2px"></div><div style="aspect-ratio:1;background:#c9a87c;border-radius:2px"></div><div style="aspect-ratio:1;background:#7a5c3a;border-radius:2px"></div></div></div></div>
+                <div class="portfolio-info">
+                    <div class="portfolio-tags"><span class="portfolio-tag">Community Management</span><span class="portfolio-tag">Instagram</span></div>
+                    <h3 class="portfolio-title">Umané by Sama — Décoration d'intérieur</h3>
+                    <p class="portfolio-desc">Gestion complète de la communication Instagram : création de contenu photo/vidéo, stories, réels et stratégie éditoriale pour une boutique déco haut de gamme.</p>
+                    <div class="portfolio-result">+5 300 followers et engagement x3</div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-editable="portfolio">
+                <div class="portfolio-preview"><div class="portfolio-preview-bg" style="background:linear-gradient(135deg,#e8f0fe,#d4e2f4);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center"><div style="width:56px;height:56px;border-radius:50%;background:#1877f2;display:flex;align-items:center;justify-content:center;margin-bottom:10px"><svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div><div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:14px;color:#1a1a2e;margin-bottom:6px">+15 Groupes Facebook locaux</div><div style="font-size:11px;color:#555;margin-bottom:14px;line-height:1.4">Cuers Inside · La Farlède Comm.<br>La Londe · La Valette · Hyères<br>Carqueiranne · La Garde · Le Pradet...</div><div style="background:white;border-radius:10px;padding:14px 20px;box-shadow:0 2px 8px rgba(0,0,0,0.08);margin-bottom:10px;width:100%;max-width:220px"><div style="font-size:28px;font-weight:800;color:#1877f2;line-height:1">100K+</div><div style="font-size:11px;color:#666;margin-top:2px">abonnés cumulés</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><span style="background:white;padding:3px 8px;border-radius:12px;font-size:10px;color:#1877f2;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,0.06)">🏘 Communautés</span><span style="background:white;padding:3px 8px;border-radius:12px;font-size:10px;color:#1877f2;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,0.06)">📢 Publicité locale</span><span style="background:white;padding:3px 8px;border-radius:12px;font-size:10px;color:#1877f2;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,0.06)">📈 Croissance</span></div></div></div>
+                <div class="portfolio-info">
+                    <div class="portfolio-tags"><span class="portfolio-tag">Facebook</span><span class="portfolio-tag">Publicité locale</span><span class="portfolio-tag">Communication</span></div>
+                    <h3 class="portfolio-title">Groupes Facebook — Réseau local 100K+</h3>
+                    <p class="portfolio-desc">Animation de plus de 15 groupes Facebook locaux (Cuers Inside, La Farlède Communication, La Londe-les-Maures...) totalisant plus de 100 000 abonnés pour la diffusion de messages publicitaires ciblés.</p>
+                    <div class="portfolio-result">100 000+ abonnés cumulés</div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal" data-editable="portfolio">
+                <div class="portfolio-preview"><div class="portfolio-preview-bg" style="background:linear-gradient(135deg,#f7f0ea,#ede2d6)"><div class="portfolio-mockup"><div class="mockup-bar"><div class="mockup-dot" style="background:#f4a8a8"></div><div class="mockup-dot" style="background:#f4d6a8"></div><div class="mockup-dot" style="background:#a8d4a8"></div></div><div class="mockup-content"><div class="mockup-line medium"></div><div class="mockup-line accent"></div><div class="mockup-block"></div><div class="mockup-line short"></div></div></div></div></div>
+                <div class="portfolio-info">
+                    <div class="portfolio-tags"><span class="portfolio-tag">Application</span><span class="portfolio-tag">Gestion de tâches</span><span class="portfolio-tag">Entreprise</span></div>
+                    <h3 class="portfolio-title">App Gestion de Tâches — Multi-entreprises</h3>
+                    <p class="portfolio-desc">Développement d'une application de gestion des tâches entre employés, déployée pour plusieurs entreprises de la région. Planification, suivi et communication d'équipe.</p>
+                    <div class="portfolio-result">Déployée dans plusieurs entreprises du Var</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="temoignages">
+    <div class="container">
+        <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto">
+            <div class="section-label" style="justify-content:center">Témoignages</div>
+            <h2 class="section-title">Ce que disent nos <em>clients</em></h2>
+            <p class="section-desc" style="margin:0 auto">La satisfaction de nos clients est notre meilleure carte de visite.</p>
+        </div>
+        <div class="testimonials-grid" id="testimonials-container">
+            <div class="testimonial-card reveal" data-editable="testimonial">
+                <div class="testimonial-quote">“</div>
+                <p class="testimonial-text">Mon site Géric-Elec a complètement transformé mon activité. Les demandes de devis arrivent directement en ligne, je gagne un temps fou. Un travail professionnel et rapide.</p>
+                <div class="testimonial-author"><div class="testimonial-avatar v1">GE</div><div><div class="testimonial-name">Gérant</div><div class="testimonial-role">Électricien</div><div class="testimonial-company">Géric-Elec — Cuers</div></div></div>
+            </div>
+            <div class="testimonial-card reveal" data-editable="testimonial">
+                <div class="testimonial-quote">“</div>
+                <p class="testimonial-text">La plateforme Cuers Entreprendre a fédéré les entrepreneurs locaux comme jamais. L\'annuaire, le forum et les événements ont créé une vraie dynamique économique sur notre commune.</p>
+                <div class="testimonial-author"><div class="testimonial-avatar v2">CE</div><div><div class="testimonial-name">Membre fondateur</div><div class="testimonial-role">Entrepreneur</div><div class="testimonial-company">Cuers Entreprendre</div></div></div>
+            </div>
+            <div class="testimonial-card reveal" data-editable="testimonial">
+                <div class="testimonial-quote">“</div>
+                <p class="testimonial-text">La gestion de notre Instagram par VS Community a donné une vraie identité visuelle à notre boutique. Les stories et réels attirent une nouvelle clientèle chaque semaine.</p>
+                <div class="testimonial-author"><div class="testimonial-avatar v3">US</div><div><div class="testimonial-name">Sama</div><div class="testimonial-role">Fondatrice</div><div class="testimonial-company">Umané by Sama — Décoration</div></div></div>
+            </div>
+            <div class="testimonial-card reveal" data-editable="testimonial">
+                <div class="testimonial-quote">“</div>
+                <p class="testimonial-text">Grâce aux groupes Facebook gérés par VS Community, notre entreprise touche des milliers de personnes dans le Var. La publicité locale n\'a jamais été aussi efficace et ciblée.</p>
+                <div class="testimonial-author"><div class="testimonial-avatar v4">CI</div><div><div class="testimonial-name">Commerçant local</div><div class="testimonial-role">Gérant</div><div class="testimonial-company">Membre Cuers Inside</div></div></div>
+            </div>
+            <div class="testimonial-card reveal" data-editable="testimonial">
+                <div class="testimonial-quote">“</div>
+                <p class="testimonial-text">L\'application de gestion des tâches a simplifié la coordination entre nos équipes. Chaque employé sait exactement quoi faire et quand. Un outil devenu indispensable.</p>
+                <div class="testimonial-author"><div class="testimonial-avatar v5">PM</div><div><div class="testimonial-name">Dirigeant PME</div><div class="testimonial-role">Chef d\'entreprise</div><div class="testimonial-company">PME du Var</div></div></div>
+            </div>
+            <div class="testimonial-card reveal" data-editable="testimonial">
+                <div class="testimonial-quote">“</div>
+                <p class="testimonial-text">VS Community comprend les besoins des PME locales. Leur approche est humaine, efficace et adaptée à notre budget. Je les recommande à tous les entrepreneurs du Var.</p>
+                <div class="testimonial-author"><div class="testimonial-avatar v6">AR</div><div><div class="testimonial-name">Artisan</div><div class="testimonial-role">Auto-entrepreneur</div><div class="testimonial-company">La Farlède</div></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- AI SECTION -->
+<section class="ai-section" id="ia">
+    <div class="container">
+        <div class="reveal">
+            <div class="section-label">Innovation IA</div>
+            <h2 class="section-title">L'intelligence artificielle au <em>service</em> de votre PME</h2>
+            <p class="section-desc">Simplifiez les tâches contraignantes, libérez du temps pour votre métier — et votre vie.</p>
+        </div>
+        <div class="ai-grid">
+            <div class="ai-features reveal">
+                <div class="ai-feature"><div class="ai-feature-icon" style="background:var(--lavender)">⚡</div><div><div class="ai-feature-title">Automatisation intelligente</div><div class="ai-feature-desc">Facturation, relances, planification, tri d'emails — l'IA prend en charge les tâches répétitives.</div></div></div>
+                <div class="ai-feature"><div class="ai-feature-icon" style="background:var(--sky)">💬</div><div><div class="ai-feature-title">Assistant client 24/7</div><div class="ai-feature-desc">Un chatbot formé sur votre métier répond à vos clients et qualifie les prospects.</div></div></div>
+                <div class="ai-feature"><div class="ai-feature-icon" style="background:var(--sage)">📊</div><div><div class="ai-feature-title">Analyse et reporting</div><div class="ai-feature-desc">Tableaux de bord clairs générés automatiquement pour prendre les bonnes décisions.</div></div></div>
+                <div class="ai-feature"><div class="ai-feature-icon" style="background:var(--peach)">🎯</div><div><div class="ai-feature-title">Détection de prospects</div><div class="ai-feature-desc">L'IA identifie et qualifie les prospects prometteurs sur vos réseaux et votre site.</div></div></div>
+            </div>
+            <div class="ai-visual reveal">
+                <div class="ai-visual-content">
+                    <div class="ai-terminal">
+                        <div class="ai-terminal-bar"><div class="ai-terminal-dot" style="background:#f4a8a8"></div><div class="ai-terminal-dot" style="background:#f4d6a8"></div><div class="ai-terminal-dot" style="background:#a8d4a8"></div></div>
+                        <div class="ai-terminal-body">
+                            <div class="ai-terminal-line"><span class="prompt">VS-IA ›</span> Analyse des demandes du jour...</div>
+                            <div class="ai-terminal-line"><span class="output">✓ 14 demandes de devis traitées</span></div>
+                            <div class="ai-terminal-line"><span class="output">✓ 3 prospects qualifiés détectés</span></div>
+                            <div class="ai-terminal-line"><span class="output">✓ 8 relances automatiques envoyées</span></div>
+                            <div class="ai-terminal-line"><span class="output">✓ Planning semaine optimisé</span></div>
+                            <div class="ai-terminal-line"><span class="prompt">VS-IA ›</span> Temps économisé : <span class="output">4h12</span></div>
+                            <div class="ai-terminal-line"><span class="prompt">VS-IA ›</span> <span class="ai-cursor"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BLOG PREVIEW -->
+<section class="blog" id="blog">
+    <div class="container">
+        <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto">
+            <div class="section-label" style="justify-content:center">Blog</div>
+            <h2 class="section-title">Actualités & <em>conseils</em> digitaux</h2>
+            <p class="section-desc" style="margin:0 auto">Nos derniers articles pour accélérer la croissance digitale de votre PME.</p>
+        </div>
+        <div class="blog-grid" id="blog-preview-container"></div>
+        <div class="blog-more"><button class="btn btn-ghost" onclick="openBlogPage()">Voir tous les articles <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></div>
+    </div>
+</section>
+
+<!-- BLOG FULL PAGE OVERLAY -->
+<div class="blog-overlay" id="blogOverlay">
+    <div class="blog-overlay-header">
+        <div class="container">
+            <div class="blog-overlay-nav">
+                <button class="blog-overlay-back" onclick="closeBlogPage()">← Retour au site</button>
+                <a href="/" class="nav-logo" style="height:32px"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAAAAAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCACMAMgDASIAAhEBAxEB/8QAHAABAAEFAQEAAAAAAAAAAAAAAAUCAwQGBwgB/8QAMhAAAgIBAgQEBQMDBQAAAAAAAAECAwQFEQYSIUETMWFxBxQiUZEjMlJigcEkQoKh0f/EABkBAQEBAQEBAAAAAAAAAAAAAAABBAIDBf/EACURAQACAgICAQMFAAAAAAAAAAABEQIDBFESIRMUMXFBQmHB8P/aAAwDAQACEQMRAD8A9lAA6cgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAW8i6nHosyMi2FVVcXKc5y2jFLzbfZFwovqrvonTdBTrsi4zi10kmtmiTdelhg6drui6je8fT9WwMu5RcvDpyIzlsu+yfl1RXqGsaVp81DO1LExpyW6hbdGMmvRN7nnLF0nWOGPi5Xomk5Hy2V814ONfKPMvBsT2k132i/wAxPQ+g6Fp2j0cuLTz3z63ZNv13XS7ynN9W3+F22MPG5OzfcTjUxNNG3Vhrqbu2Zg52HnVuzCy6MmC83VYpJfgquysWiahdkVVza3UZTSbRRdi4vi/NSrhXbBb+KklJL1fdejNBpyLNf4jlOG/JbZy1/wBNa7/jr/cnM5eXHxiIi8pmoNGiNszN1EOi1zhZBThJSi+qae6ZUU1QjXXGuC2jFJJeiKjfF17Z5AAVAAAAAAAAAAAAAAAAAAAAAAAAHL/jfgW6blaNx3g0qy/SciEciP8AOpy6b+zbX/M3zhjXtL4i0qvUdKyY3UzS5o7/AFVy7xkuzRka1p2Nq2k5emZkeajKqlVYvRrbf37nnHgHNyuBfiV8rnScIV3vCzOylBvZT/t9Ml6Hzd236XdGX7cvv/EtevD5tdfrDtfxK1ueBoNmLXTfXblTVPO4PlUH+58y6dV028+pZ+F+D/pLNRmv3fp1ey/c/wDBXoXFmn8Ta/q/DtuNXZjV80aZ780b4x2U/wDvqmuxPcMVxxtOlp8YpLCtlQn/ACS6p+7TW/ruc468d3Jx3eVxFxH5hZynXpnXVT/SUAB9RjAAAAAAAAAAAAAAAAAAAAAAAAAABYzbLacaVtVUrpQ6uEf3SXdL128jnHH/AMPsfjLNr4h0PUseq+ytQtU4t128u6TbXWMl5NNdu2x041/iDhqnMhk5Wm5GVpmpWQbV+JdKvnnt054r6Z9durW+3czcnTG3Cpi4/wB9ntpz8Mriaa/8POCI8IeNqep5td+S6/DgqYvlgm+u2/WUnsl5G5aNTbXRbdfFwtybZXSg/wDZv0UfdJLf13LfDWJmYeg4ePqOVZl5sK077py5nKb6y2f2Tey9ESROPx8deMeMVHX5Nm3LOZubAAaniAAAAAAAAAAAAAAAAAAAAAAI5Ydq1adnT5aTV22/VWpcvl9ttn7oqox74azkX7foWQS+rZtSWy+l+ezXmn3W682ceU9OqjtnnwwdapyLsWCxkpuF0Jzqb2VsE+sd/wD3o9tn0ZZzca6zSpV4eKseXjRslS5RXiRU05R3W6XMk/8APmxOUxfoiEofSJx8TJqr1OyuDhG9b0Y/Mlyy5Nm+j2W7+3v5tljR8HU8bNx/mrXdTRRPHjLxN24pxcJyX8ns0/b1J5z0vjHadBB24ep/MXyhJ+DPIjeo+J1TjJLlX9Lit9vuvUzM3Hunk2yrjzRtx3V+7ble76v069vsT5J6PGO0gDDzqL7L6rMefJKuMmm39LfT6ZLumk/Ytzx73p+HUofXXZVKa5vJJ9evcs5zc+kiI7SAI/Mw/F1TEv8ABhKEFPxG9vsuX36/g+XYUpa3VkxT8CVbdy3Wzsi14b29nP8AC+yL5T0VHaRAB25AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9k=" alt="VS Community" style="height:32px;width:auto"></a>
+            </div>
+        </div>
+    </div>
+    <div id="blogPageContent"></div>
+</div>
+
+<!-- PRICING -->
+<section class="pricing" id="tarifs">
+    <div class="container">
+        <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto">
+            <div class="section-label" style="justify-content:center">Nos formules</div>
+            <h2 class="section-title">Des offres adaptées à <em>chaque</em> PME</h2>
+            <p class="section-desc" style="margin:0 auto">Pas de surprise. Des tarifs transparents avec un accompagnement humain.</p>
+        </div>
+        <div class="pricing-grid" id="pricing-container">
+            <div class="pricing-card reveal" data-editable="pricing">
+                <div class="pricing-name">Essentiel</div>
+                <p class="pricing-desc">Pour les PME qui démarrent leur présence digitale.</p>
+                <div class="pricing-price">990€ <span>/ projet</span></div>
+                <div class="pricing-note">+ 99€/mois d'accompagnement</div>
+                <ul class="pricing-features"><li>Site web vitrine responsive</li><li>Optimisation SEO de base</li><li>Rédaction de 5 pages</li><li>Formation administration</li><li>Support email 3 mois</li></ul>
+                <a href="#contact" class="btn btn-outline pricing-cta">Choisir Essentiel</a>
+            </div>
+            <div class="pricing-card featured reveal" data-editable="pricing">
+                <div class="pricing-name">Croissance</div>
+                <p class="pricing-desc">L'offre complète pour accélérer votre développement.</p>
+                <div class="pricing-price">2 490€ <span>/ projet</span></div>
+                <div class="pricing-note">+ 249€/mois d'accompagnement</div>
+                <ul class="pricing-features"><li>Tout de l'offre Essentiel</li><li>Community management (2 réseaux)</li><li>Intégration IA (chatbot + auto.)</li><li>Interviews & diffusion presse</li><li>Reporting mensuel détaillé</li><li>Accompagnement stratégique</li></ul>
+                <a href="#contact" class="btn btn-primary pricing-cta">Choisir Croissance</a>
+            </div>
+            <div class="pricing-card reveal" data-editable="pricing">
+                <div class="pricing-name">Premium</div>
+                <p class="pricing-desc">Transformation digitale complète avec apps sur-mesure.</p>
+                <div class="pricing-price">Sur devis</div>
+                <div class="pricing-note">Accompagnement illimité inclus</div>
+                <ul class="pricing-features"><li>Tout de l'offre Croissance</li><li>Application mobile iOS & Android</li><li>Outils métier sur-mesure</li><li>Automatisation avancée par IA</li><li>Formation équipe complète</li><li>Support prioritaire 7j/7</li></ul>
+                <a href="#contact" class="btn btn-outline pricing-cta">Demander un devis</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+    <div class="container">
+        <div class="cta-banner-inner reveal">
+            <h2 class="cta-banner-title">Prêt à donner un <em>nouvel élan</em> à votre entreprise ?</h2>
+            <p class="cta-banner-desc">Réservez votre audit digital gratuit de 30 minutes. Nous analyserons votre situation et vous proposerons un plan d'action concret — sans engagement.</p>
+            <div class="cta-banner-actions">
+                <a href="#contact" class="btn btn-primary">Réserver mon audit gratuit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                <a href="tel:+33624258990" class="btn btn-outline">Nous appeler</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto">
+            <div class="section-label" style="justify-content:center">Questions fréquentes</div>
+            <h2 class="section-title">Vous avez des <em>questions</em> ?</h2>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Combien de temps pour créer un site web ?<span class="faq-icon">+</span></div><div class="faq-answer"><div class="faq-answer-inner">En moyenne, un site vitrine est livré en 2 à 4 semaines. Un site e-commerce ou une application métier peut prendre 4 à 8 semaines selon la complexité.</div></div></div>
+            <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">L'IA va-t-elle remplacer mes employés ?<span class="faq-icon">+</span></div><div class="faq-answer"><div class="faq-answer-inner">Non. L'IA libère vos équipes des tâches répétitives pour qu'elles se concentrent sur la qualité du service et la relation client.</div></div></div>
+            <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Que comprend l'audit digital gratuit ?<span class="faq-icon">+</span></div><div class="faq-answer"><div class="faq-answer-inner">Un appel de 30 minutes : analyse de votre présence en ligne, points forts, axes d'amélioration et plan d'action personnalisé.</div></div></div>
+            <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Je n'y connais rien en digital, c'est un problème ?<span class="faq-icon">+</span></div><div class="faq-answer"><div class="faq-answer-inner">C'est notre spécialité ! Nous gérons tout de A à Z et vous formons pour que vous soyez autonome sur les outils.</div></div></div>
+            <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Proposez-vous des facilités de paiement ?<span class="faq-icon">+</span></div><div class="faq-answer"><div class="faq-answer-inner">Oui, paiement en 3 fois sans frais pour tous les projets. Échéancier personnalisé pour les formules Premium.</div></div></div>
+            <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Comment mesurez-vous les résultats ?<span class="faq-icon">+</span></div><div class="faq-answer"><div class="faq-answer-inner">KPIs définis dès le départ : trafic web, leads, taux de conversion, engagement social. Reporting mensuel détaillé.</div></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="reveal">
+            <div class="section-label">Contact</div>
+            <h2 class="section-title">Parlons de votre <em>projet</em></h2>
+            <p class="section-desc">Remplissez le formulaire ou contactez-nous directement. Réponse sous 24h.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="reveal">
+                <div class="contact-info-item"><div class="contact-info-icon">📧</div><div><div class="contact-info-label">Email</div><div class="contact-info-value"><a href="mailto:contact@vscommunity.com">contact@vscommunity.com</a></div></div></div>
+                <div class="contact-info-item"><div class="contact-info-icon">📞</div><div><div class="contact-info-label">Téléphone</div><div class="contact-info-value"><a href="tel:+33624258990">+33 6 24 25 89 90</a></div></div></div>
+                <div class="contact-info-item"><div class="contact-info-icon">📍</div><div><div class="contact-info-label">Localisation</div><div class="contact-info-value">La Garde, Var (83)</div></div></div>
+                <div class="contact-info-item"><div class="contact-info-icon">⏰</div><div><div class="contact-info-label">Disponibilité</div><div class="contact-info-value">Lun — Ven, 9h — 18h</div></div></div>
+                <div class="audit-box"><div class="audit-box-title">🎁 Audit digital gratuit</div><p class="audit-box-desc">30 minutes avec notre expert pour analyser votre présence digitale et recevoir un plan d'action personnalisé — offert et sans engagement.</p></div>
+            </div>
+            <form class="contact-form reveal" name="demande-devis" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="handleSubmit(event)">
+                <input type="hidden" name="form-name" value="demande-devis">
+                <p style="display:none"><label>Ne pas remplir : <input name="bot-field"></label></p>
+                <div class="form-row"><div class="form-group"><label class="form-label">Prénom *</label><input type="text" name="prenom" class="form-input" placeholder="Jean" required></div><div class="form-group"><label class="form-label">Nom *</label><input type="text" name="nom" class="form-input" placeholder="Dupont" required></div></div>
+                <div class="form-group"><label class="form-label">Email professionnel *</label><input type="email" name="email" class="form-input" placeholder="jean@monentreprise.fr" required></div>
+                <div class="form-group"><label class="form-label">Téléphone</label><input type="tel" name="telephone" class="form-input" placeholder="+33 6 12 34 56 78"></div>
+                <div class="form-group"><label class="form-label">Entreprise *</label><input type="text" name="entreprise" class="form-input" placeholder="Mon Entreprise SARL" required></div>
+                <div class="form-group"><label class="form-label">Service souhaité *</label><select name="service" class="form-select" required><option value="" disabled selected>Sélectionnez un service</option><option>Création de site web</option><option>Application mobile / web</option><option>Community management</option><option>Intégration IA</option><option>Contenu & rédaction</option><option>Interviews & relations presse</option><option>Offre complète</option></select></div>
+                <div class="form-group"><label class="form-label">Votre projet</label><textarea name="projet" class="form-textarea" placeholder="Décrivez votre activité, vos besoins et objectifs..."></textarea></div>
+                <button type="submit" class="btn btn-primary" style="align-self:flex-start">Envoyer ma demande <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo"><img src="data:image/jpeg;base64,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" alt="VS Community"></div>
+                <p class="footer-brand-desc">Votre partenaire digital de confiance. Nous transformons les PME en entreprises connectées, visibles et performantes.</p>
+            </div>
+            <div><div class="footer-heading">Services</div><ul class="footer-links"><li><a href="#services">Sites web</a></li><li><a href="#services">Applications</a></li><li><a href="#services">Community management</a></li><li><a href="#services">Intégration IA</a></li><li><a href="#services">Contenu & rédaction</a></li></ul></div>
+            <div><div class="footer-heading">Entreprise</div><ul class="footer-links"><li><a href="#">À propos</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#temoignages">Témoignages</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#contact">Contact</a></li></ul></div>
+            <div><div class="footer-heading">Ressources</div><ul class="footer-links"><li><a href="#blog">Blog</a></li><li><a href="#">Guide PME digitale</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li><li><a href="#">CGV</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copy">© 2025 VS Community. Tous droits réservés.</div>
+            <div class="footer-socials">
+                <a href="#" class="footer-social" aria-label="Facebook">f</a>
+                <a href="#" class="footer-social" aria-label="Instagram">ig</a>
+                <a href="#" class="footer-social" aria-label="LinkedIn">in</a>
+                <a href="#" class="footer-social" aria-label="YouTube">yt</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0})" aria-label="Retour en haut">↑</button>
+
+<!-- ADMIN TRIGGER BUTTON -->
+<button class="admin-trigger" onclick="openAdmin()" title="Administration">⚙</button>
+
+<!-- ADMIN OVERLAY -->
+<div class="admin-overlay" id="adminOverlay">
+    <div class="admin-panel">
+        <div class="admin-header">
+            <div class="admin-title">🔐 Administration VS Community</div>
+            <button class="admin-close" onclick="closeAdmin()">×</button>
+        </div>
+        <div class="admin-body" id="adminBody">
+            <!-- LOGIN FORM (shown when not authenticated) -->
+            <div id="adminLogin" class="admin-login">
+                <h3>Connexion</h3>
+                <p>Identifiez-vous pour modifier le site.</p>
+                <div class="form-group" style="margin-bottom:14px">
+                    <label class="form-label">Identifiant</label>
+                    <input type="text" class="form-input" id="adminUser" placeholder="admin" autocomplete="username">
+                </div>
+                <div class="form-group" style="margin-bottom:20px">
+                    <label class="form-label">Mot de passe</label>
+                    <input type="password" class="form-input" id="adminPass" placeholder="••••••••" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLogin()">
+                </div>
+                <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="doLogin()">Se connecter</button>
+                <p id="loginError" style="color:#c44;font-size:.82rem;margin-top:12px;display:none">Identifiants incorrects</p>
+            </div>
+
+            <!-- ADMIN CONTENT (shown when authenticated) -->
+            <div id="adminContent" style="display:none">
+                <div class="admin-tabs">
+                    <div class="admin-tab active" onclick="switchAdminTab('portfolio',this)">Réalisations</div>
+                    <div class="admin-tab" onclick="switchAdminTab('testimonials',this)">Témoignages</div>
+                    <div class="admin-tab" onclick="switchAdminTab('pricing',this)">Tarifs</div>
+                    <div class="admin-tab" onclick="switchAdminTab('blog',this)">Blog</div>
+                    <div class="admin-tab" onclick="switchAdminTab('settings',this)">Paramètres</div>
+                </div>
+
+                <!-- PORTFOLIO ADMIN -->
+                <div class="admin-section active" id="admin-portfolio">
+                    <div id="portfolio-editor"></div>
+                    <button class="admin-add-btn" onclick="addPortfolioItem()">+ Ajouter une réalisation</button>
+                </div>
+
+                <!-- TESTIMONIALS ADMIN -->
+                <div class="admin-section" id="admin-testimonials">
+                    <div id="testimonials-editor"></div>
+                    <button class="admin-add-btn" onclick="addTestimonialItem()">+ Ajouter un témoignage</button>
+                </div>
+
+                <!-- PRICING ADMIN -->
+                <div class="admin-section" id="admin-pricing">
+                    <div id="pricing-editor"></div>
+                </div>
+
+                <!-- BLOG ADMIN -->
+                <div class="admin-section" id="admin-blog">
+                    <div id="blog-editor"></div>
+                    <button class="admin-add-btn" onclick="addBlogItem()">+ Ajouter un article</button>
+                </div>
+
+                <!-- SETTINGS ADMIN -->
+                <div class="admin-section" id="admin-settings">
+                    <div class="admin-item">
+                        <div class="admin-item-header"><div class="admin-item-title">Changer le mot de passe</div></div>
+                        <div class="admin-field"><label>Nouveau mot de passe</label><input type="password" id="newPassInput" class="form-input" placeholder="Nouveau mot de passe"></div>
+                        <div class="admin-field"><label>Confirmer</label><input type="password" id="confirmPassInput" class="form-input" placeholder="Confirmer le mot de passe"></div>
+                        <button class="btn btn-primary" style="margin-top:8px;font-size:.85rem;padding:10px 20px" onclick="changePassword()">Mettre à jour</button>
+                    </div>
+                    <div class="admin-item">
+                        <div class="admin-item-header"><div class="admin-item-title">Exporter les données</div></div>
+                        <p style="font-size:.85rem;color:var(--muted);margin-bottom:12px">Téléchargez une sauvegarde JSON de toutes vos données éditables.</p>
+                        <button class="btn btn-outline" style="font-size:.85rem;padding:10px 20px" onclick="exportData()">📥 Télécharger le backup</button>
+                    </div>
+                    <div class="admin-item">
+                        <div class="admin-item-header"><div class="admin-item-title">Se déconnecter</div></div>
+                        <button class="btn btn-outline" style="font-size:.85rem;padding:10px 20px;color:#c44;border-color:rgba(204,68,68,.2)" onclick="doLogout()">Déconnexion</button>
+                    </div>
+                </div>
+
+                <div class="admin-save-bar">
+                    <button class="btn btn-outline" onclick="closeAdmin()" style="font-size:.85rem;padding:10px 20px">Annuler</button>
+                    <button class="btn btn-primary" onclick="saveAllChanges()" style="font-size:.85rem;padding:10px 20px">💾 Sauvegarder les modifications</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div class="admin-toast" id="adminToast"></div>
+
+<script>
+// ============================================================
+// VS COMMUNITY — SITE + ADMIN CMS (localStorage-based)
+// ============================================================
+
+// === DATA STORE ===
+const DEFAULT_DATA = {
+    credentials: { user: 'vframb@gmail.com', pass: 'Nept0mat3?!' },
+    portfolio: [
+        { title: 'Géric-Elec — Électricien à Cuers', desc: 'Création du site vitrine complet avec présentation des prestations, certifications Qualifelec et optimisation SEO locale.', tags: 'Site web, SEO, Contenu', result: '+200% de demandes de devis en ligne', color1: '#e8ede6', color2: '#d4ddd0' },
+        { title: 'Cuers Entreprendre — Réseau d\'entrepreneurs', desc: 'Plateforme communautaire complète : annuaire professionnel, forum, événements et assistant IA.', tags: 'Plateforme web, Réseau local, Annuaire', result: '+150 entrepreneurs inscrits', color1: '#eef3f7', color2: '#dce6ee' },
+        { title: 'Umané by Sama — Décoration d\'intérieur', desc: 'Gestion complète de la communication Instagram : contenu photo/vidéo, stories, réels et stratégie éditoriale.', tags: 'Community Management, Instagram', result: '+5 300 followers et engagement x3', color1: '#f3f0f6', color2: '#e4dded' },
+        { title: 'Groupes Facebook — Réseau local 100K+', desc: 'Animation de +15 groupes Facebook locaux totalisant +100 000 abonnés pour la diffusion publicitaire ciblée.', tags: 'Facebook, Publicité locale, Communication', result: '100 000+ abonnés cumulés', color1: '#eef6f0', color2: '#d4e8da' },
+        { title: 'App Gestion de Tâches — Multi-entreprises', desc: 'Application de gestion des tâches entre employés, déployée pour plusieurs entreprises de la région.', tags: 'Application, Gestion de tâches, Entreprise', result: 'Déployée dans plusieurs entreprises du Var', color1: '#f7f0ea', color2: '#ede2d6' }
+    ],
+    testimonials: [
+        { name: 'Gérant', role: 'Électricien', company: 'Géric-Elec — Cuers', text: 'Mon site a complètement transformé mon activité. Les demandes de devis arrivent directement en ligne, je gagne un temps fou.', initials: 'GE', variant: 'v1' },
+        { name: 'Membre fondateur', role: 'Entrepreneur', company: 'Cuers Entreprendre', text: "La plateforme a fédéré les entrepreneurs locaux comme jamais. L'annuaire, le forum et les événements ont créé une vraie dynamique.", initials: 'CE', variant: 'v2' },
+        { name: 'Sama', role: 'Fondatrice', company: 'Umané by Sama — Décoration', text: 'La gestion de notre Instagram a donné une vraie identité visuelle à notre boutique. Les stories attirent une nouvelle clientèle chaque semaine.', initials: 'US', variant: 'v3' },
+        { name: 'Commerçant local', role: 'Gérant', company: 'Membre Cuers Inside', text: "Grâce aux groupes Facebook, notre entreprise touche des milliers de personnes dans le Var. La publicité locale n'a jamais été aussi efficace.", initials: 'CI', variant: 'v4' },
+        { name: 'Dirigeant PME', role: "Chef d'entreprise", company: 'PME du Var', text: "L'application de gestion des tâches a simplifié la coordination entre nos équipes. Un outil devenu indispensable.", initials: 'PM', variant: 'v5' },
+        { name: 'Artisan', role: 'Auto-entrepreneur', company: 'La Farlède', text: "VS Community comprend les besoins des PME locales. Leur approche est humaine, efficace et adaptée à notre budget.", initials: 'AR', variant: 'v6' }
+    ],
+    pricing: [
+        { name: 'Essentiel', desc: 'Pour les PME qui démarrent leur présence digitale.', price: '990€', priceNote: '/ projet', monthly: '+ 99€/mois d\'accompagnement', features: 'Site web vitrine responsive\nOptimisation SEO de base\nRédaction de 5 pages\nFormation administration\nSupport email 3 mois', featured: false, cta: 'Choisir Essentiel' },
+        { name: 'Croissance', desc: "L'offre complète pour accélérer votre développement.", price: '2 490€', priceNote: '/ projet', monthly: '+ 249€/mois d\'accompagnement', features: "Tout de l'offre Essentiel\nCommunity management (2 réseaux)\nIntégration IA (chatbot + auto.)\nInterviews & diffusion presse\nReporting mensuel détaillé\nAccompagnement stratégique", featured: true, cta: 'Choisir Croissance' },
+        { name: 'Premium', desc: 'Transformation digitale complète avec apps sur-mesure.', price: 'Sur devis', priceNote: '', monthly: 'Accompagnement illimité inclus', features: "Tout de l'offre Croissance\nApplication mobile iOS & Android\nOutils métier sur-mesure\nAutomatisation avancée par IA\nFormation équipe complète\nSupport prioritaire 7j/7", featured: false, cta: 'Demander un devis' }
+    ],
+    blog: [
+        { title: 'Bienvenue sur le blog VS Community', date: '2025-02-12', cover: '', content: "Nous lançons notre blog pour partager avec vous nos **conseils**, **astuces** et **retours d'expérience** sur la transformation digitale des PME.\n\nChaque semaine, retrouvez ici des articles pratiques sur :\n\n- La création et l'optimisation de sites web\n- Les stratégies de community management\n- L'intégration de l'IA dans votre quotidien\n- Les bonnes pratiques SEO locales\n\nRestez connectés et n'hésitez pas à nous contacter pour toute question !", video: '', tags: 'Actualités, VS Community', published: true },
+        { title: '5 raisons d\'avoir un site web en 2025 pour votre PME', date: '2025-02-10', cover: '', content: "En 2025, ne pas avoir de site web pour votre PME, c'est comme ne pas avoir de vitrine. Voici **5 raisons essentielles** :\n\n**1. Visibilité 24h/24**\nVotre site travaille pour vous même quand vous dormez. Les clients potentiels peuvent découvrir vos services à tout moment.\n\n**2. Crédibilité professionnelle**\n87% des consommateurs recherchent une entreprise en ligne avant de la contacter. Un site professionnel inspire confiance.\n\n**3. Génération de leads**\nAvec un formulaire de contact optimisé, votre site devient votre meilleur commercial.\n\n**4. SEO local**\nApparaître dans les résultats Google quand quelqu'un cherche vos services dans votre zone géographique.\n\n**5. Avantage concurrentiel**\nBeaucoup de PME locales n'ont toujours pas de site. C'est votre opportunité de vous démarquer !", video: '', tags: 'Conseils, Site web, PME', published: true }
+    ]
+};
+
+function getData() {
+    try {
+        const stored = localStorage.getItem('vsc_data');
+        if (stored) return JSON.parse(stored);
+    } catch(e) {}
+    return JSON.parse(JSON.stringify(DEFAULT_DATA));
+}
+
+function saveData(data) {
+    localStorage.setItem('vsc_data', JSON.stringify(data));
+}
+
+let siteData = getData();
+let isLoggedIn = !!sessionStorage.getItem('vsc_admin');
+
+// === RENDER SITE FROM DATA ===
+function renderPortfolio() {
+    const container = document.getElementById('portfolio-container');
+    if (!container) return;
+    container.innerHTML = siteData.portfolio.map((p, i) => `
+        <div class="portfolio-item reveal visible" data-editable="portfolio">
+            <div class="portfolio-preview"><div class="portfolio-preview-bg" style="background:linear-gradient(135deg,${p.color1},${p.color2})"><div class="portfolio-mockup"><div class="mockup-bar"><div class="mockup-dot" style="background:#f4a8a8"></div><div class="mockup-dot" style="background:#f4d6a8"></div><div class="mockup-dot" style="background:#a8d4a8"></div></div><div class="mockup-content"><div class="mockup-line ${i%2?'medium':''} accent"></div><div class="mockup-line ${i%2?'short':'medium'}"></div><div class="mockup-line ${i%2?'':'short'}"></div><div class="mockup-block"></div></div></div></div></div>
+            <div class="portfolio-info">
+                <div class="portfolio-tags">${p.tags.split(',').map(t => `<span class="portfolio-tag">${t.trim()}</span>`).join('')}</div>
+                <h3 class="portfolio-title">${p.title}</h3>
+                <p class="portfolio-desc">${p.desc}</p>
+                <div class="portfolio-result">${p.result}</div>
+            </div>
+        </div>
+    `).join('');
+}
+
+function renderTestimonials() {
+    const container = document.getElementById('testimonials-container');
+    if (!container) return;
+    const variants = ['v1','v2','v3','v4','v5','v6'];
+    container.innerHTML = siteData.testimonials.map((t, i) => `
+        <div class="testimonial-card reveal visible" data-editable="testimonial">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">${t.text}</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ${t.variant || variants[i % 6]}">${t.initials}</div><div><div class="testimonial-name">${t.name}</div><div class="testimonial-role">${t.role}</div><div class="testimonial-company">${t.company}</div></div></div>
+        </div>
+    `).join('');
+}
+
+function renderPricing() {
+    const container = document.getElementById('pricing-container');
+    if (!container) return;
+    container.innerHTML = siteData.pricing.map(p => `
+        <div class="pricing-card ${p.featured ? 'featured' : ''} reveal visible" data-editable="pricing">
+            <div class="pricing-name">${p.name}</div>
+            <p class="pricing-desc">${p.desc}</p>
+            <div class="pricing-price">${p.price} ${p.priceNote ? '<span>' + p.priceNote + '</span>' : ''}</div>
+            <div class="pricing-note">${p.monthly}</div>
+            <ul class="pricing-features">${p.features.split('\n').map(f => `<li>${f}</li>`).join('')}</ul>
+            <a href="#contact" class="btn ${p.featured ? 'btn-primary' : 'btn-outline'} pricing-cta">${p.cta}</a>
+        </div>
+    `).join('');
+}
+
+// === BLOG RENDERING ===
+function parseMd(text) {
+    if (!text) return '';
+    return text
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '<em>$1</em>')
+        .replace(/!\[([^\]]*)\]\(([^)]+)\)/g, '<img src="$2" alt="$1">')
+        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank">$1</a>')
+        .replace(/^- (.+)$/gm, '<li>$1</li>')
+        .replace(/(<li>.*<\/li>)/s, '<ul>$1</ul>')
+        .split('\n\n').map(p => {
+            p = p.trim();
+            if (!p || p.startsWith('<ul>') || p.startsWith('<img') || p.startsWith('<li>')) return p;
+            return '<p>' + p + '</p>';
+        }).join('\n');
+}
+
+function formatDate(d) {
+    if (!d) return '';
+    const months = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+    const parts = d.split('-');
+    return parseInt(parts[2]) + ' ' + months[parseInt(parts[1])-1] + ' ' + parts[0];
+}
+
+function getPublishedBlog() {
+    return siteData.blog.filter(b => b.published).sort((a,b) => b.date.localeCompare(a.date));
+}
+
+function renderBlogPreview() {
+    const container = document.getElementById('blog-preview-container');
+    if (!container) return;
+    const articles = getPublishedBlog().slice(0, 3);
+    if (articles.length === 0) {
+        container.innerHTML = '<p style="text-align:center;color:var(--muted);grid-column:1/-1">Aucun article publié pour le moment.</p>';
+        return;
+    }
+    container.innerHTML = articles.map((a, idx) => {
+        const originalIdx = siteData.blog.indexOf(a);
+        const excerpt = a.content.replace(/\*\*?/g,'').replace(/!\[.*?\]\(.*?\)/g,'').replace(/\[([^\]]+)\]\(.*?\)/g,'$1').replace(/^- /gm,'').substring(0, 150) + '...';
+        return `<div class="blog-card reveal visible" onclick="openBlogArticle(${originalIdx})">
+            <div class="blog-card-cover">${a.cover ? '<img src="'+esc(a.cover)+'" alt="'+esc(a.title)+'">' : '📝'}</div>
+            <div class="blog-card-body">
+                <div class="blog-card-date">${formatDate(a.date)}</div>
+                <div class="blog-card-title">${esc(a.title)}</div>
+                <div class="blog-card-excerpt">${esc(excerpt)}</div>
+                <div class="blog-card-tags">${a.tags.split(',').map(t => '<span class="blog-card-tag">'+t.trim()+'</span>').join('')}</div>
+            </div>
+        </div>`;
+    }).join('');
+}
+
+function openBlogPage() {
+    const overlay = document.getElementById('blogOverlay');
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    renderBlogList();
+}
+
+function closeBlogPage() {
+    document.getElementById('blogOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+}
+
+function renderBlogList() {
+    const container = document.getElementById('blogPageContent');
+    const articles = getPublishedBlog();
+    container.innerHTML = '<div class="blog-list"><div class="blog-list-title">Blog VS Community</div><div class="blog-list-desc">Tous nos articles, conseils et actualités pour les PME.</div><div class="blog-grid">' +
+        articles.map(a => {
+            const originalIdx = siteData.blog.indexOf(a);
+            const excerpt = a.content.replace(/\*\*?/g,'').replace(/!\[.*?\]\(.*?\)/g,'').replace(/\[([^\]]+)\]\(.*?\)/g,'$1').replace(/^- /gm,'').substring(0, 150) + '...';
+            return `<div class="blog-card" onclick="openBlogArticle(${originalIdx})" style="cursor:pointer">
+                <div class="blog-card-cover">${a.cover ? '<img src="'+esc(a.cover)+'" alt="'+esc(a.title)+'">' : '📝'}</div>
+                <div class="blog-card-body">
+                    <div class="blog-card-date">${formatDate(a.date)}</div>
+                    <div class="blog-card-title">${esc(a.title)}</div>
+                    <div class="blog-card-excerpt">${esc(excerpt)}</div>
+                    <div class="blog-card-tags">${a.tags.split(',').map(t => '<span class="blog-card-tag">'+t.trim()+'</span>').join('')}</div>
+                </div>
+            </div>`;
+        }).join('') +
+        '</div></div>';
+}
+
+function openBlogArticle(idx) {
+    const a = siteData.blog[idx];
+    if (!a) return;
+    const overlay = document.getElementById('blogOverlay');
+    if (!overlay.classList.contains('open')) {
+        overlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+    }
+    let videoHtml = '';
+    if (a.video) {
+        let vid = a.video;
+        if (vid.includes('youtube.com/watch')) vid = vid.replace('watch?v=', 'embed/');
+        else if (vid.includes('youtu.be/')) vid = vid.replace('youtu.be/', 'youtube.com/embed/');
+        videoHtml = '<div class="video-embed"><iframe src="'+esc(vid)+'" allowfullscreen></iframe></div>';
+    }
+    const container = document.getElementById('blogPageContent');
+    container.innerHTML = `<div class="blog-article">
+        <div class="blog-article-meta"><span>${formatDate(a.date)}</span><span>·</span><span>${a.tags}</span></div>
+        <h1 class="blog-article-title">${esc(a.title)}</h1>
+        ${a.cover ? '<img class="blog-article-cover" src="'+esc(a.cover)+'" alt="'+esc(a.title)+'">' : ''}
+        <div class="blog-article-content">${parseMd(a.content)}${videoHtml}</div>
+        <div class="blog-article-tags">${a.tags.split(',').map(t => '<span class="blog-card-tag">'+t.trim()+'</span>').join('')}</div>
+        <div style="margin-top:40px"><button class="btn btn-ghost" onclick="renderBlogList()">← Retour aux articles</button></div>
+    </div>`;
+    container.scrollTop = 0;
+    document.getElementById('blogOverlay').scrollTop = 0;
+}
+
+// === ADMIN PANEL ===
+function openAdmin() {
+    document.getElementById('adminOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if (isLoggedIn) {
+        document.getElementById('adminLogin').style.display = 'none';
+        document.getElementById('adminContent').style.display = 'block';
+        loadAdminEditors();
+    } else {
+        document.getElementById('adminLogin').style.display = 'block';
+        document.getElementById('adminContent').style.display = 'none';
+    }
+}
+function closeAdmin() {
+    document.getElementById('adminOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+}
+
+function doLogin() {
+    const user = document.getElementById('adminUser').value;
+    const pass = document.getElementById('adminPass').value;
+    if (user === siteData.credentials.user && pass === siteData.credentials.pass) {
+        isLoggedIn = true;
+        sessionStorage.setItem('vsc_admin', '1');
+        document.getElementById('adminLogin').style.display = 'none';
+        document.getElementById('adminContent').style.display = 'block';
+        document.getElementById('loginError').style.display = 'none';
+        loadAdminEditors();
+        toast('Connexion réussie ✓');
+    } else {
+        document.getElementById('loginError').style.display = 'block';
+    }
+}
+
+function doLogout() {
+    isLoggedIn = false;
+    sessionStorage.removeItem('vsc_admin');
+    document.getElementById('adminLogin').style.display = 'block';
+    document.getElementById('adminContent').style.display = 'none';
+    document.getElementById('adminUser').value = '';
+    document.getElementById('adminPass').value = '';
+    toast('Déconnecté');
+}
+
+function changePassword() {
+    const np = document.getElementById('newPassInput').value;
+    const cp = document.getElementById('confirmPassInput').value;
+    if (!np || np.length < 6) { toast('Le mot de passe doit faire au moins 6 caractères'); return; }
+    if (np !== cp) { toast('Les mots de passe ne correspondent pas'); return; }
+    siteData.credentials.pass = np;
+    saveData(siteData);
+    document.getElementById('newPassInput').value = '';
+    document.getElementById('confirmPassInput').value = '';
+    toast('Mot de passe mis à jour ✓');
+}
+
+function switchAdminTab(tab, el) {
+    document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('admin-' + tab).classList.add('active');
+}
+
+// === ADMIN EDITORS ===
+function loadAdminEditors() {
+    loadPortfolioEditor();
+    loadTestimonialsEditor();
+    loadPricingEditor();
+    loadBlogEditor();
+}
+
+function loadPortfolioEditor() {
+    const el = document.getElementById('portfolio-editor');
+    el.innerHTML = siteData.portfolio.map((p, i) => `
+        <div class="admin-item">
+            <div class="admin-item-header"><div class="admin-item-title">${p.title}</div><div class="admin-item-actions"><button class="admin-btn-sm danger" onclick="removePortfolio(${i})">Supprimer</button></div></div>
+            <div class="admin-field"><label>Titre</label><input value="${esc(p.title)}" onchange="siteData.portfolio[${i}].title=this.value"></div>
+            <div class="admin-field"><label>Description</label><textarea onchange="siteData.portfolio[${i}].desc=this.value">${esc(p.desc)}</textarea></div>
+            <div class="admin-field"><label>Tags (séparés par des virgules)</label><input value="${esc(p.tags)}" onchange="siteData.portfolio[${i}].tags=this.value"></div>
+            <div class="admin-field"><label>Résultat</label><input value="${esc(p.result)}" onchange="siteData.portfolio[${i}].result=this.value"></div>
+        </div>
+    `).join('');
+}
+
+function loadTestimonialsEditor() {
+    const el = document.getElementById('testimonials-editor');
+    el.innerHTML = siteData.testimonials.map((t, i) => `
+        <div class="admin-item">
+            <div class="admin-item-header"><div class="admin-item-title">${t.name}</div><div class="admin-item-actions"><button class="admin-btn-sm danger" onclick="removeTestimonial(${i})">Supprimer</button></div></div>
+            <div class="admin-field"><label>Nom</label><input value="${esc(t.name)}" onchange="siteData.testimonials[${i}].name=this.value;siteData.testimonials[${i}].initials=this.value.split(' ').map(w=>w[0]).join('').toUpperCase().slice(0,2)"></div>
+            <div class="admin-field"><label>Fonction</label><input value="${esc(t.role)}" onchange="siteData.testimonials[${i}].role=this.value"></div>
+            <div class="admin-field"><label>Entreprise</label><input value="${esc(t.company)}" onchange="siteData.testimonials[${i}].company=this.value"></div>
+            <div class="admin-field"><label>Témoignage</label><textarea onchange="siteData.testimonials[${i}].text=this.value">${esc(t.text)}</textarea></div>
+        </div>
+    `).join('');
+}
+
+function loadPricingEditor() {
+    const el = document.getElementById('pricing-editor');
+    el.innerHTML = siteData.pricing.map((p, i) => `
+        <div class="admin-item">
+            <div class="admin-item-header"><div class="admin-item-title">${p.name} ${p.featured ? '⭐' : ''}</div></div>
+            <div class="admin-field"><label>Nom de l'offre</label><input value="${esc(p.name)}" onchange="siteData.pricing[${i}].name=this.value"></div>
+            <div class="admin-field"><label>Description</label><input value="${esc(p.desc)}" onchange="siteData.pricing[${i}].desc=this.value"></div>
+            <div class="admin-field"><label>Prix</label><input value="${esc(p.price)}" onchange="siteData.pricing[${i}].price=this.value"></div>
+            <div class="admin-field"><label>Note de prix (ex: / projet)</label><input value="${esc(p.priceNote)}" onchange="siteData.pricing[${i}].priceNote=this.value"></div>
+            <div class="admin-field"><label>Mensualité</label><input value="${esc(p.monthly)}" onchange="siteData.pricing[${i}].monthly=this.value"></div>
+            <div class="admin-field"><label>Fonctionnalités (une par ligne)</label><textarea rows="6" onchange="siteData.pricing[${i}].features=this.value">${esc(p.features)}</textarea></div>
+            <div class="admin-field"><label>Texte du bouton</label><input value="${esc(p.cta)}" onchange="siteData.pricing[${i}].cta=this.value"></div>
+            <div class="admin-field"><label><input type="checkbox" ${p.featured?'checked':''} onchange="siteData.pricing[${i}].featured=this.checked"> Offre mise en avant</label></div>
+        </div>
+    `).join('');
+}
+
+function addPortfolioItem() {
+    siteData.portfolio.push({ title: 'Nouveau Projet', desc: 'Description du projet...', tags: 'Web', result: '+XX% résultat', color1: '#eef3f7', color2: '#dce6ee' });
+    loadPortfolioEditor();
+    toast('Réalisation ajoutée');
+}
+
+function addTestimonialItem() {
+    siteData.testimonials.push({ name: 'Nouveau Client', role: 'Fonction', company: 'Entreprise', text: 'Témoignage...', initials: 'NC', variant: 'v' + ((siteData.testimonials.length % 6) + 1) });
+    loadTestimonialsEditor();
+    toast('Témoignage ajouté');
+}
+
+function removePortfolio(i) {
+    if (confirm('Supprimer cette réalisation ?')) { siteData.portfolio.splice(i, 1); loadPortfolioEditor(); toast('Réalisation supprimée'); }
+}
+
+function removeTestimonial(i) {
+    if (confirm('Supprimer ce témoignage ?')) { siteData.testimonials.splice(i, 1); loadTestimonialsEditor(); toast('Témoignage supprimé'); }
+}
+
+function loadBlogEditor() {
+    const el = document.getElementById('blog-editor');
+    if (!el) return;
+    el.innerHTML = siteData.blog.map((b, i) => `
+        <div class="admin-item">
+            <div class="admin-item-header">
+                <div class="admin-item-title">${esc(b.title)} ${b.published ? '<span style="color:#4a8c5c;font-size:.75rem">● Publié</span>' : '<span style="color:#c44;font-size:.75rem">● Brouillon</span>'}</div>
+                <div class="admin-item-actions"><button class="admin-btn-sm danger" onclick="removeBlog(${i})">Supprimer</button></div>
+            </div>
+            <div class="admin-field"><label>Titre</label><input value="${esc(b.title)}" onchange="siteData.blog[${i}].title=this.value"></div>
+            <div class="admin-field"><label>Date (AAAA-MM-JJ)</label><input type="date" value="${esc(b.date)}" onchange="siteData.blog[${i}].date=this.value"></div>
+            <div class="admin-field"><label>Image de couverture</label>
+                <div class="blog-cover-upload">
+                    <input value="${esc(b.cover)}" placeholder="URL de l'image ou upload ci-dessous" onchange="siteData.blog[${i}].cover=this.value" style="flex:1">
+                    ${b.cover ? '<img class="blog-cover-preview" src="'+esc(b.cover)+'">' : ''}
+                </div>
+                <input type="file" accept="image/*" onchange="handleCoverUpload(${i},this)" style="margin-top:6px;font-size:.82rem">
+            </div>
+            <div class="admin-field"><label>Contenu (markdown simplifié : **gras**, *italique*, [lien](url), ![image](url), - liste)</label><textarea rows="10" onchange="siteData.blog[${i}].content=this.value">${esc(b.content)}</textarea></div>
+            <div class="admin-field"><label>Vidéo YouTube (URL)</label><input value="${esc(b.video)}" placeholder="https://www.youtube.com/watch?v=..." onchange="siteData.blog[${i}].video=this.value"></div>
+            <div class="admin-field"><label>Tags (séparés par des virgules)</label><input value="${esc(b.tags)}" onchange="siteData.blog[${i}].tags=this.value"></div>
+            <div class="admin-field"><label><select onchange="siteData.blog[${i}].published=(this.value==='true')"><option value="true" ${b.published?'selected':''}>Publié</option><option value="false" ${!b.published?'selected':''}>Brouillon</option></select></label></div>
+        </div>
+    `).join('');
+}
+
+function addBlogItem() {
+    const today = new Date().toISOString().slice(0,10);
+    siteData.blog.push({ title: 'Nouvel article', date: today, cover: '', content: 'Écrivez votre article ici...', video: '', tags: 'Actualités', published: false });
+    loadBlogEditor();
+    toast('Article ajouté (brouillon)');
+}
+
+function removeBlog(i) {
+    if (confirm('Supprimer cet article ?')) { siteData.blog.splice(i, 1); loadBlogEditor(); toast('Article supprimé'); }
+}
+
+function handleCoverUpload(i, input) {
+    const file = input.files[0];
+    if (!file) return;
+    if (file.size > 2 * 1024 * 1024) { toast('Image trop lourde (max 2 Mo)'); return; }
+    const reader = new FileReader();
+    reader.onload = function(e) {
+        siteData.blog[i].cover = e.target.result;
+        loadBlogEditor();
+        toast('Image uploadée ✓');
+    };
+    reader.readAsDataURL(file);
+}
+
+function saveAllChanges() {
+    saveData(siteData);
+    renderPortfolio();
+    renderTestimonials();
+    renderPricing();
+    renderBlogPreview();
+    toast('Modifications sauvegardées ✓');
+}
+
+function exportData() {
+    const blob = new Blob([JSON.stringify(siteData, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'vscommunity-backup-' + new Date().toISOString().slice(0,10) + '.json';
+    a.click();
+    toast('Backup téléchargé');
+}
+
+function esc(str) { return String(str || '').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
+
+function toast(msg) {
+    const t = document.getElementById('adminToast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+// === LOAD SAVED DATA ON PAGE LOAD ===
+renderBlogPreview();
+if (localStorage.getItem('vsc_data')) {
+    renderPortfolio();
+    renderTestimonials();
+    renderPricing();
+}
+
+// === GENERAL SITE JS ===
+function openMobileMenu() { document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeMobileMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
+function toggleFaq(el) {
+    const item = el.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+}
+function handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const btn = form.querySelector('button[type="submit"]');
+    const orig = btn.innerHTML;
+    btn.innerHTML = 'Envoi en cours...';
+    btn.disabled = true;
+    fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+    }).then(r => {
+        if (r.ok) {
+            btn.innerHTML = '✓ Merci ! Votre demande a bien été envoyée. Nous vous recontactons sous 24h.';
+            btn.style.background = '#4a8c5c';
+            btn.style.padding = '14px 24px';
+            setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; btn.style.padding = ''; btn.disabled = false; form.reset(); }, 4000);
+        } else {
+            btn.innerHTML = '✗ Erreur, veuillez réessayer.';
+            btn.style.background = '#c0392b';
+            setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; btn.disabled = false; }, 3000);
+        }
+    }).catch(() => {
+        btn.innerHTML = '✗ Erreur réseau, veuillez réessayer.';
+        btn.style.background = '#c0392b';
+        setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; btn.disabled = false; }, 3000);
+    });
+}
+
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Navbar scroll + back to top
+window.addEventListener('scroll', () => {
+    document.querySelector('nav').classList.toggle('scrolled', window.pageYOffset > 80);
+    document.getElementById('backToTop').classList.toggle('visible', window.pageYOffset > 400);
+});
+
+// Animated counters
+function animateCounters() {
+    document.querySelectorAll('.hero-stat-number').forEach(el => {
+        const target = parseInt(el.getAttribute('data-target'));
+        const prefix = el.getAttribute('data-prefix') || '';
+        const suffix = el.getAttribute('data-suffix') || '';
+        if (isNaN(target)) return;
+        let current = 0;
+        const increment = target / 60;
+        const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) { current = target; clearInterval(timer); }
+            el.textContent = prefix + Math.floor(current) + suffix;
+        }, 25);
+    });
+}
+
+// Trigger counters when hero stats become visible
+const counterObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            animateCounters();
+            obs.unobserve(e.target);
+        }
+    });
+}, { threshold: 0.3 });
+const heroStats = document.getElementById('heroStats');
+if (heroStats) counterObserver.observe(heroStats);
+</script>
+</body>
+</html>
