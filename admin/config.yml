@@ -1,0 +1,21 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "blog"
+    label: "Articles de blog"
+    folder: "blog"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Titre", name: "title", widget: "string" }
+      - { label: "Date de publication", name: "date", widget: "datetime", format: "YYYY-MM-DD" }
+      - { label: "Image de couverture", name: "cover", widget: "image", required: false }
+      - { label: "Tags", name: "tags", widget: "list", default: ["Actualités"] }
+      - { label: "Publié", name: "published", widget: "boolean", default: true }
+      - { label: "Vidéo YouTube", name: "video", widget: "string", required: false }
+      - { label: "Contenu", name: "body", widget: "markdown" }
